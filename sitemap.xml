@@ -30,9 +30,33 @@
   </url>
   <url>
     <loc>https://www.torikai-eyeclinic.com/myopia.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.torikai-eyeclinic.com/myopia-atropine.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.torikai-eyeclinic.com/myopia-orthok.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.torikai-eyeclinic.com/myopia-misight.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.torikai-eyeclinic.com/myopia-miyosmart.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.torikai-eyeclinic.com/ptosis.html</loc>
